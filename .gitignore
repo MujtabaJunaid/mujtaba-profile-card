@@ -1,0 +1,4 @@
+node_modules/
+.env
+*.log
+mujtaba_api_key.txt
