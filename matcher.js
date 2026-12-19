@@ -1,1 +1,39 @@
-(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.IndustryMatcher=api})(typeof globalThis!=='undefined'?globalThis:this,function(){const matches={IT:{name:'AI Engineering, MERN Stack & DevOps',detail:'Relevant expertise: AI engineering, research and development, MERN stack, and DevOps.'},Design:{name:'Product collaboration',detail:'Mujtaba builds polished applications and can collaborate with product designers.'},Analytics:{name:'AI research & development',detail:'Relevant expertise: AI research and development. Add confirmed analytics projects to refine this match.'},Healthcare:{name:'AI research & development',detail:'Relevant expertise: AI research and development. Add confirmed healthcare work to refine this match.'}};function industryFor(role){if(['AI Engineer','Full-Stack Engineer','DevOps Engineer'].includes(role))return'IT';if(role==='Product Designer')return'Design';if(role==='Data Analyst')return'Analytics';if(role==='Healthcare Researcher')return'Healthcare';return null}return{matches,industryFor}});
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.IndustryMatcher = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  const matches = {
+    IT: {
+      name: 'AI Engineering, MERN Stack & DevOps',
+      detail: 'Relevant expertise: AI engineering, the MERN stack, and DevOps delivery.'
+    },
+    Design: {
+      name: 'Product collaboration',
+      detail: 'Mujtaba builds polished, accessible interfaces and works closely with product designers.'
+    },
+    Analytics: {
+      name: 'AI research & development',
+      detail: 'Relevant expertise: AI research and development, including evaluation and retrieval pipelines.'
+    },
+    Healthcare: {
+      name: 'AI research & development',
+      detail: 'Relevant expertise: AI research and development, applied to domain-specific document and record workflows.'
+    }
+  };
+
+  const roles = {
+    'AI Engineer': 'IT',
+    'Full-Stack Engineer': 'IT',
+    'DevOps Engineer': 'IT',
+    'Product Designer': 'Design',
+    'Data Analyst': 'Analytics',
+    'Healthcare Researcher': 'Healthcare'
+  };
+
+  function industryFor(role) {
+    return roles[role] || null;
+  }
+
+  return { matches, roles, industryFor };
+});
