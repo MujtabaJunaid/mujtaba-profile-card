@@ -1,1 +1,16 @@
-{"name":"mujtaba-profile-card","version":"1.0.0","private":true,"scripts":{"start":"node server.js","test":"node --test --test-isolation=none tests/*.test.js","test:unit":"node --test --test-isolation=none tests/unit.test.js","test:integration":"node --test --test-isolation=none tests/integration.test.js","test:regression":"node --test --test-isolation=none tests/regression.test.js","test:smoke":"node --test --test-isolation=none tests/smoke.test.js"},"engines":{"node":">=22"}}
+{
+  "name": "mujtaba-profile-card",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "test:unit": "node --test --test-isolation=none tests/unit.test.js",
+    "test:integration": "node --test --test-isolation=none tests/integration.test.js",
+    "test:regression": "node --test --test-isolation=none tests/regression.test.js",
+    "test:smoke": "node --test --test-isolation=none tests/smoke.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
